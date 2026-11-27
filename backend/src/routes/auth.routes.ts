@@ -1,6 +1,6 @@
 import { Router } from "express";
-import { loginHandler, logOutHandler, registerHandler } from "../controller/auth.controller";
-import protectedRoute from "../middleware/auth.middleware";
+import { loginHandler, logOutHandler, registerHandler } from "../controller/auth.controller.js";
+import protectedRoute from "../middleware/auth.middleware.js";
 
 
 export default (router: Router) => {

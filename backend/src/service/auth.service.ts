@@ -1,6 +1,6 @@
-import { BAD_REQUEST, CONFLICT, NOT_FOUND } from "../constant/http";
-import UserModel from "../model/user.model"
-import appAssert from "../utils/appAssert";
+import { BAD_REQUEST, CONFLICT, NOT_FOUND } from "../constant/http.js";
+import UserModel from "../model/user.model.js"
+import appAssert from "../utils/appAssert.js";
 
 type LoginData= {
     email: string,

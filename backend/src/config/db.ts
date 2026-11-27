@@ -1,5 +1,5 @@
 import { connect } from "mongoose"
-import { MONGO_URI } from "../constant/env"
+import { MONGO_URI } from "../constant/env.js"
 
 
 const connectDB = async()=> {

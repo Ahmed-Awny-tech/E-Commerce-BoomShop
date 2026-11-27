@@ -1,4 +1,4 @@
-import { cloudinary_folder_name } from "../constant/cloudinary";
+import { cloudinary_folder_name } from "../constant/cloudinary.js";
 const extractPublicId = (cloudinaryUrl:string) => {
   if (cloudinaryUrl.includes(cloudinary_folder_name)) {
     const path = cloudinaryUrl.split("/upload/")[1]; // e.g. v1754352033/Boom_Shop-images/ambzpclfrydyuhdnw9w4.png

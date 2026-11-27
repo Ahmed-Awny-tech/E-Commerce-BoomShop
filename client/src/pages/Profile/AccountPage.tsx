@@ -47,7 +47,9 @@ const AccountPage = () => {
           <div className="flex items-center justify-center gap-4 mb-8">
             <div className="relative size-64 border-4 border-gray-600 rounded-full">
               <Avatar className="w-full h-full">
-                <AvatarImage src={img || authUser?.profilePicture} className='object-cover object-center' />
+                <AvatarImage src={img || (authUser?.profilePicture.startsWith("<svg") ?
+                     `data:image/svg+xml;charset=utf-8,${encodeURIComponent(authUser.profilePicture)}`:
+                    authUser?.profilePicture)} className='object-cover object-center' />
                 <AvatarFallback className="text-lg font-semibold">
                   JD
                 </AvatarFallback>

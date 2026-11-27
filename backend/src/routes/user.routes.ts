@@ -1,7 +1,7 @@
 import { Router } from "express";
-import protectedRoute from "../middleware/auth.middleware";
-import { changePassword, getUserById, getUserUsername, syncUser, updateProfile } from "../controller/user.controller";
-import upload from "../utils/upload";
+import protectedRoute from "../middleware/auth.middleware.js";
+import { changePassword, getUserById, getUserUsername, syncUser, updateProfile } from "../controller/user.controller.js";
+import upload from "../utils/upload.js";
 
 
 export default (router: Router) => {

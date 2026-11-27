@@ -1,6 +1,9 @@
-import { sign, SignOptions, verify, VerifyOptions } from "jsonwebtoken";
-import { UserDocument } from "../model/user.model";
-import { JWT_SECRET } from "../constant/env";
+import jwt from "jsonwebtoken";
+import type { SignOptions, VerifyOptions } from "jsonwebtoken";
+
+const { sign, verify } = jwt;
+import { UserDocument } from "../model/user.model.js";
+import { JWT_SECRET } from "../constant/env.js";
 
 type TokenPayload = {
   userId: UserDocument["_id"];

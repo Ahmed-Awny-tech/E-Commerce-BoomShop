@@ -132,7 +132,9 @@ const BottomHeader = () => {
           <Link to={"/profile"}>
             <div className="size-12 rounded-full border-2 border-main-border cursor-pointer bg-main-heading">
               <img
-                src={authUser.profilePicture}
+                  src={authUser.profilePicture.startsWith("<svg") ?
+                     `data:image/svg+xml;charset=utf-8,${encodeURIComponent(authUser.profilePicture)}`:
+                    authUser.profilePicture}
                 className="w-full h-full rounded-full object-cover"
                 title={authUser.username}
                 alt={authUser.username}

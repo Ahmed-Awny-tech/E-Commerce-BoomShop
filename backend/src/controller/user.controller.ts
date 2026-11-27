@@ -1,11 +1,11 @@
-import { BAD_REQUEST, NOT_FOUND, OK } from "../constant/http";
-import asyncHandler from "../middleware/asyncHandler";
-import UserModel from "../model/user.model";
-import appAssert from "../utils/appAssert";
-import base64 from "../utils/base64";
-import { deleteImage, uploadImage } from "../utils/cloudinary";
-import extractPublicId from "../utils/extractPublicId";
-import { changePasswordValidation, profileValidation } from "../utils/validateUser";
+import { BAD_REQUEST, NOT_FOUND, OK } from "../constant/http.js";
+import asyncHandler from "../middleware/asyncHandler.js";
+import UserModel from "../model/user.model.js";
+import appAssert from "../utils/appAssert.js";
+import base64 from "../utils/base64.js";
+import { deleteImage, uploadImage } from "../utils/cloudinary.js";
+import extractPublicId from "../utils/extractPublicId.js";
+import { changePasswordValidation, profileValidation } from "../utils/validateUser.js";
 
 
 

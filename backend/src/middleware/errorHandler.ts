@@ -1,6 +1,6 @@
 import { ErrorRequestHandler } from "express";
-import { INTERNAL_SERVER_ERROR } from "../constant/http";
-import AppError from "../utils/AppError";
+import { INTERNAL_SERVER_ERROR } from "../constant/http.js";
+import AppError from "../utils/AppError.js";
 
 
 const errorHandler: ErrorRequestHandler = (err, req, res, next) => {

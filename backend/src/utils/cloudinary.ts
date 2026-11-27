@@ -1,5 +1,5 @@
-import cloudinary from "../config/cloudinary"
-import { cloudinary_folder_name } from "../constant/cloudinary";
+import cloudinary from "../config/cloudinary.js"
+import { cloudinary_folder_name } from "../constant/cloudinary.js";
 
 export const uploadImage = async(image:string)=>{
     const uploadedImage = await cloudinary.uploader.upload(image, {

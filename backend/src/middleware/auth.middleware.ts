@@ -1,7 +1,7 @@
 import { RequestHandler } from "express";
-import appAssert from "../utils/appAssert";
-import { UNAUTHORIZED } from "../constant/http";
-import { verifyToken } from "../utils/jsonwebtoken";
+import appAssert from "../utils/appAssert.js";
+import { UNAUTHORIZED } from "../constant/http.js";
+import { verifyToken } from "../utils/jsonwebtoken.js";
 
 
 const protectedRoute:RequestHandler = (req,res,next)=> {

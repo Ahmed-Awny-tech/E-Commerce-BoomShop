@@ -1,9 +1,9 @@
-import { BAD_REQUEST, CREATED, OK } from "../constant/http";
-import asyncHandler from "../middleware/asyncHandler";
-import { createUser, signUpUser } from "../service/auth.service";
-import appAssert from "../utils/appAssert";
-import { AuthCookie, ClearCookies } from "../utils/cookies";
-import { loginValidation, registerValidation } from "../utils/validateUser";
+import { BAD_REQUEST, CREATED, OK } from "../constant/http.js";
+import asyncHandler from "../middleware/asyncHandler.js";
+import { createUser, signUpUser } from "../service/auth.service.js";
+import appAssert from "../utils/appAssert.js";
+import { AuthCookie, ClearCookies } from "../utils/cookies.js";
+import { loginValidation, registerValidation } from "../utils/validateUser.js";
 
 
 

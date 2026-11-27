@@ -64,7 +64,9 @@ const SettingsSidebar = () => {
       <div className="flex items-center justify-start gap-4 mb-4 border border-gray-300 bg-gray-100 px-4 py-1 rounded-full">
         <Avatar className="size-16 border-2 border-gray-400">
           <AvatarImage
-            src={authUser?.profilePicture}
+            src={authUser?.profilePicture.startsWith("<svg") ?
+                     `data:image/svg+xml;charset=utf-8,${encodeURIComponent(authUser.profilePicture)}`:
+                    authUser?.profilePicture}
             className="object-cover"
           />
           <AvatarFallback className="text-lg font-semibold">JD</AvatarFallback>

@@ -1,12 +1,12 @@
 import express from 'express';
 import { createServer } from "http";
 import cors from'cors';
-import { CLIENT_API, NODE_ENV, PORT } from './constant/env';
-import connectDB from './config/db';
-import errorHandler from './middleware/errorHandler';
-import routes from './routes';
+import { CLIENT_API, NODE_ENV, PORT } from './constant/env.js';
+import connectDB from './config/db.js';
+import errorHandler from './middleware/errorHandler.js';
+import routes from './routes/index.js';
 import cookieParser from "cookie-parser";
-import notFoundHandler from './middleware/notFoundHandler';
+import notFoundHandler from './middleware/notFoundHandler.js';
 
 
 const app = express();

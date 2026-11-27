@@ -1,7 +1,8 @@
 import { Document, model, Schema, Types } from "mongoose";
-import { compareValue, hashValue } from "../utils/bcrypt";
-import { signToken, verifyToken } from "../utils/jsonwebtoken";
-import genAvatar from "../utils/avatar";
+import { compareValue, hashValue } from "../utils/bcrypt.js";
+import { signToken, verifyToken } from "../utils/jsonwebtoken.js";
+import genAvatar from "../utils/avatar.js";
+import { randomUUID } from "crypto";
 
 
 export interface UserDocument extends Document {
@@ -56,7 +57,7 @@ const userSchema = new Schema<UserDocument>(
     },
     profilePicture: {
       type: String,
-      default: genAvatar(),
+      default:()=> genAvatar(randomUUID()),
     }
   },
   { timestamps: true }
